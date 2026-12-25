@@ -52,7 +52,7 @@ Alongside FindMyRes, I have designed, developed, and deployed over 30 custom web
 
 I am actively seeking **Software Engineering and Web Development Internship opportunities**.
 
-* **Email:** [mnmahlatsi1@gmail.com](mailto:mnmahlatsi1@gmail.com)
-* **WhatsApp / Phone:** +27 75 854 8396 / +27 68 330 0028
+* **Email:** [maleboneomahlatsi@gmail.com](mailto:maleboneomahlatsi@gmail.com)
+* **WhatsApp / Phone:** +27 68 330 0028  / +27 75 854 8396 
 * **LinkedIn:** [linkedin.com/in/malebo-mahlatsi](https://www.linkedin.com/in/malebo-mahlatsi)
 * **Live Product:** [findmyres.co.za](https://findmyres.co.za)
