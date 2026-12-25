@@ -1,6 +1,6 @@
 # Hi, I'm Malebo Mahlatsi 👋
 ### Full-Stack Web Developer & 3rd-Year Computer Science Student @ North-West University
-📍 Mahikeng, South Africa | 🌐 [findmyres.co.za](https://findmyres.co.za) | 💼 [LinkedIn](https://www.linkedin.com/in/malebo-mahlatsi) | ✉️ [mnmahlatsi1@gmail.com](mailto:mnmahlatsi1@gmail.com)
+📍 Johannesburg, South Africa | 🌐 [findmyres.co.za](https://findmyres.co.za) | 💼 [LinkedIn](https://www.linkedin.com/in/malebo-mahlatsi) | ✉️ [maleboneomahlatsi@gmail.com](mailto:maleboneomahlatsi@gmail.com)
 
 ---
 
